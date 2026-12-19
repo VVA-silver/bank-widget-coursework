@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "bank-widget-coursework"
+version = "0.1.0"
+description = "Курсовой проект: анализ банковских транзакций"
+authors = ["Your Name <you@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.2.0"
+openpyxl = "^3.1.0"
+requests = "^2.32.0"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-cov = "^7.0.0"
+flake8 = "^7.0.0"
+isort = "^5.13.0"
+black = "^24.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 119
+
+[tool.isort]
+line_length = 119
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "--cov=src --cov-report=term-missing --cov-fail-under=80"
